@@ -1,0 +1,2 @@
+Welcome to the MobleSnortwithTagging wiki!
+The goal of this project is to create a tool for the analysis of traffic on the 802.11 standard.  The goal is to allow for the quicker identification of problems on the network.  We are not responsible for how this project is used.  The development of this project is to make people safer.  You should always have permission to monitor traffic.  
